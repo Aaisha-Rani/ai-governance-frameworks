@@ -10,9 +10,9 @@ This checklist focuses on identifying risks related to data, model behavior, sys
 
 ## 1. Data Risks
 
-- Is the training data missing any important groups of people?  
+- Does the training data cover all important groups of people?  
 - Does the data include diverse genders, backgrounds, and age groups?  
-- Is there a risk that past bias is present in the data?  
+- Has the data been checked for past bias?  
 - Is sensitive data (like gender or name) handled appropriately?  
 - Do we know where the data comes from?  
 - Is the data reviewed or updated regularly?
@@ -23,7 +23,7 @@ This checklist focuses on identifying risks related to data, model behavior, sys
 - Does the model make consistent decisions for similar candidates?  
 - Can we understand why the model selected or rejected a candidate?  
 - Has the model been tested on different types of candidates?  
-- Are there signs that the model behaves unfairly for certain groups?  
+- Does the model behave fairly across different groups?  
 - Can the model be corrected or improved if issues are found?  
 - Is the model’s performance measured using clear metrics?
 - **[EU AI Act Art. 15]** Does the system meet a predefined technical threshold for metric accuracy, robustness, and stability against data drift?
@@ -41,9 +41,9 @@ This checklist focuses on identifying risks related to data, model behavior, sys
 
 ## 4. Risk & Impact
 
-- Can this system unfairly reject qualified candidates?  
-- Could this system negatively impact certain groups of people?  
-- Is this system being used in a high-stakes decision (like hiring)?  
+- Are there safeguards against unfairly rejecting qualified candidates?  
+- Has the impact on different groups of people been assessed?  
+- Is the system safe to use in high-stakes decisions (like hiring)?  
 - Are the most critical risks identified and prioritized?
 - **[EU AI Act Annex III]** Is this recruitment tool explicitly declared in the corporate risk register as a High-Risk AI System requiring institutional compliance?
 
